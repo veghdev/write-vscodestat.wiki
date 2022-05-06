@@ -101,7 +101,7 @@ const WriteVscodeStat = require("write-vscodestat").default;
 const targetExtension = "gitlens";
 const writevscodestat = new WriteVscodeStat(targetExtension);
 
-writevscodestat.getVscodeStat("2022-03", "2022-04-10").then(stats => {
+writevscodestat.getVscodeStat().then(stats => {
     console.log(stats);
 });
 ```
@@ -122,6 +122,6 @@ const writevscodestat = new WriteVscodeStat(targetExtension, csvDir);
 
 writevscodestat.mergeStoredData = true;
 writevscodestat.datePeriod = "month";
-writevscodestat.writeVscodeStat("2022", "2022-03");
+writevscodestat.writeVscodeStat();
 ```
 
